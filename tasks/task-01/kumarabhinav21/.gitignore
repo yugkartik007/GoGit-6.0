@@ -1,0 +1,5 @@
+logs/*
+!logs/.gitkeep
+*.log
+.env
+node_modules/
